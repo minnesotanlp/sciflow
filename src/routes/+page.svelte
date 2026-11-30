@@ -92,7 +92,7 @@
     const faqs = [
         {
             q: "Who owns this data?",
-            a: "You do. You have full control over your data. Everything we do with your data will go through you.",
+            a: "The University of Minnesota owns the research data generated under this study. Participants do not own the data outright, but they control their individual contribution — including what is released publicly and the right to request deletion at any time.",
         },
         {
             q: "Is the point of this to have my job scoped by AI?",
